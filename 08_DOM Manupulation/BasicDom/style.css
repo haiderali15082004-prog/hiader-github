@@ -1,0 +1,17 @@
+/* h1 {
+  background-color: burlywood;
+  color: red;
+}
+
+p {
+  background-color: cornflowerblue;
+} */
+
+p {
+  width: 80px;
+  height: 80px;
+  background-color: red;
+  border: 5px solid green;
+  scale: 0.5;
+  transition: all linear 0.5s;
+}

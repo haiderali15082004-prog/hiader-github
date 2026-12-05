@@ -1,0 +1,47 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* .grand-parent {
+  padding: 100px;
+  background-color: cornflowerblue;
+}
+
+.parent {
+  padding: 70px;
+  margin: 30px;
+  background-color: darkkhaki;
+}
+
+.child {
+  padding: 40px;
+  margin: 20px;
+  background-color: gainsboro;
+} */
+
+.container {
+  background-color: aqua;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5rem;
+  flex-wrap: wrap;
+  padding: 150px;
+  cursor: grabbing;
+}
+
+.box {
+  background-color: red;
+  color: white;
+  font-size: 60px;
+  padding: 10px;
+  border-radius: 50%;
+  width: 120px;
+  height: 120px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}

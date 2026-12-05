@@ -1,0 +1,40 @@
+/* div {
+  background-color: burlywood;
+  padding: 20px;
+}
+
+p {
+  border: 2px solid black;
+  padding: 5px;
+}
+
+button {
+  width: 80px;
+  height: 80px;
+  margin: 10px;
+  padding: 10px;
+} */
+
+/*.box {
+  background-color: red;
+  padding: 10px;
+}
+
+.box2 {
+  font-size: 60px;
+  text-decoration: underline;
+} */
+
+/*.redBg {
+  background-color: red;
+} */
+
+.light {
+  background-color: white;
+  color: black;
+}
+
+.dark {
+  background-color: black;
+  color: white;
+}
